@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="ht1.png" type="image/x-icon">
+    <title>Landing Page Elegan</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #1a1a1a, #2e2e2e);
+            color: #f5f5f5;
+            text-align: center;
+            overflow-x: hidden;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        header {
+            padding: 50px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            color: #ff9f43;
+            -webkit-text-stroke-width: .2px;
+            -webkit-text-stroke-color: white;
+            animation: glow .5s infinite alternate;
+        }
+        
+        .ani{
+            animation: kelip .75s infinite alternate;
+        }
+
+        @keyframes kelip{
+            from{
+                background-color:#ff9f43;
+            } to {
+                background-color:#ff9f43;
+                box-shadow: 0 0 10px 2px #f5f5f5;
+            }
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 5px #ff9f43, 0 0 10px #ff9f43; }
+            to { text-shadow: 0 0 15px #ffc56d, 0 0 30px #ffc56d; }
+        }
+
+        header p {
+            font-size: 1rem;
+            color: white;
+            max-width: 50rem;
+            margin: auto;
+        }
+
+        header p input{
+            border: black 1px solid;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background: #ff9f43;
+            color: #1a1a1a;
+            padding: 15px 30px;
+            border-radius: 30px;
+            font-size: 1.2rem;
+            margin-top: 20px;
+            text-decoration: none;
+            box-shadow: 0 4px 15px rgba(255, 159, 67, 0.5);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .cta-btn:hover {
+            background: #ffc56d;
+            transform: scale(1.05);
+        }
+        .capt{
+            line-height: 1;
+        }
+        .btn{
+            display: flex;
+            flex-direction: column;
+        }
+        .d-none{
+            display: none;
+        }
+        .value{
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>WELCOME BABE!</h1>
+        <div class="capt">
+            <h3 id="misi">Kalo kamu udah sampai disini berarti kamu sudah menyelesaikan tantangan pertama, gimana? mudah kann?</h3>
+            <h5 id="misi1">Misi kamu disini adalah melengkapi kalimat yang ada, disitu ada beberapa kata kosong yang harus kamu isi</5>
+        </div>
+        <p id="soal">Hari ini tanggal <input type="text" id="tanggal"> adalah hari yg sangat spesial bagi kita, terimakasih sayang sudah nemenin aku sampai saat ini. Kita udah <input type="text" id="tahun"> tahun bareng dan semoga terus2 sampai selamanya nggeh. Jangan lupa minum air <input type="text" id="putih"> dan jaga <input type="text" id="kesehatan"> biar ngga sakit. Semangat sayang nyelesaiin puzzle nyaa, semoga bisa sampai akhir nggeh. Sebelum lanjut doa dulu nggeh, kalo mau memulai sesuatu baiknya mengucap <input type="text" id="ucap"></p>
+
+        <div class="value">
+            <h5 id="bo1">1. Salah</h5>
+            <h5 id="bo2">2. Salah</h5>
+            <h5 id="bo3">3. Salah</h5>
+            <h5 id="bo4">4. Salah</h5>
+            <h5 id="bo5">5. Salah</h5>
+        </div>
+        <div class="btn">
+            <a onclick="kirim()" class="cta-btn" id="jawab">Kirim Jawaban</a>
+            <a class="cta-btn d-none" id="klik" href="https://drive.google.com/drive/folders/1jc4xEhPwK5cinUQpNeS4eGexjKHrwim2?usp=sharing">- KLIK DISINI -</a>
+        </div>
+    </header>
+
+    <script src="main.js"></script>
+</body>
+</html>
